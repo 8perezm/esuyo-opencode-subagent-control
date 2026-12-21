@@ -1,0 +1,24 @@
+{
+  "name": "esuyo-opencode-subagent-control",
+  "version": "0.1.0",
+  "description": "OpenCode V2 server plugin that lets a parent session inspect and steer its descendant subagent sessions.",
+  "type": "module",
+  "exports": {
+    ".": "./src/index.ts",
+    "./server": "./src/index.ts"
+  },
+  "files": [
+    "src"
+  ],
+  "scripts": {
+    "typecheck": "tsc --noEmit"
+  },
+  "peerDependencies": {
+    "@opencode/plugin": ">=2.0.0"
+  },
+  "devDependencies": {
+    "@opencode/plugin": "^2.6.6",
+    "@types/node": "^24.0.0",
+    "typescript": "^5.9.0"
+  }
+}
