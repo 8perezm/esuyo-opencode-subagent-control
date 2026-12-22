@@ -1,17 +1,40 @@
 {
-  "name": "esuyo-opencode-subagent-control",
+  "name": "@esuyo/esuyo-opencode-subagent-control",
   "version": "0.1.0",
   "description": "OpenCode V2 server plugin that lets a parent session inspect and steer its descendant subagent sessions.",
   "type": "module",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/8perezm/esuyo-opencode-subagent-control.git"
+  },
+  "homepage": "https://github.com/8perezm/esuyo-opencode-subagent-control#readme",
+  "bugs": {
+    "url": "https://github.com/8perezm/esuyo-opencode-subagent-control/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "subagents",
+    "subagent-control"
+  ],
   "exports": {
     ".": "./src/index.ts",
     "./server": "./src/index.ts"
   },
   "files": [
-    "src"
+    "src",
+    "README.md",
+    "LICENSE"
   ],
   "scripts": {
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "check": "npm run typecheck",
+    "pack:check": "npm pack --dry-run",
+    "prepublishOnly": "npm run check && npm run pack:check"
   },
   "peerDependencies": {
     "@opencode/plugin": ">=2.0.0"

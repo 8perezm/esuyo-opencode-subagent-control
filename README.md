@@ -55,7 +55,7 @@ project’s `opencode.json(c)`:
 ```jsonc
 {
   "$schema": "https://opencode.ai/config.json",
-  "plugins": ["esuyo-opencode-subagent-control"]
+  "plugins": ["@esuyo/esuyo-opencode-subagent-control"]
 }
 ```
 
@@ -67,11 +67,11 @@ project’s `opencode.json(c)`:
 }
 ```
 
-For work in this repo, `.opencode/plugins/esuyo-subagent-control/index.ts`
-re-exports the package entry point, and OpenCode auto-loads plugins under
-`.opencode/plugins/` — no config entry needed. (A relative `"."` entry in
-`opencode.jsonc` does **not** work for this: it resolves against the server
-process's working directory, not the workspace.)
+The plugin entry point is `src/index.ts` (see `exports` in `package.json`).
+To use this checkout while working here, use the local-path entry above with
+this repo's absolute path. (A relative `"."` entry in `opencode.jsonc` does
+**not** work for this: it resolves against the server process's working
+directory, not the workspace.)
 
 Requires OpenCode V2 (`@opencode/plugin` 2.6.x). The underlying session
 HttpApi is still experimental, so pin/test against the OpenCode version you
