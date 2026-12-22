@@ -1,4 +1,4 @@
-# esuyo-opencode-subagent-control
+# esuyo-opencode-subagent-control.
 
 An OpenCode V2 **server plugin** that lets a parent session inspect and steer
 its own descendant subagent sessions, instead of waiting passively for each
